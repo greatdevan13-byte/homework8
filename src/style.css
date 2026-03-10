@@ -1,0 +1,30 @@
+body{
+    background: linear-gradient(to right,#4facfe,#00f2fe);
+    min-height:100vh;
+}
+
+/* Center card */
+.auth-card{
+    max-width:400px;
+    margin:auto;
+    margin-top:80px;
+    border-radius:10px;
+}
+
+/* Navbar hover effect */
+.nav-link-custom{
+    color:white;
+    text-decoration:none;
+    margin-left:15px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-link-custom:hover{
+    color:#00f2fe;
+}
+.auth-head{
+    font-family: cursive;
+   text-decoration: underline;
+    letter-spacing: 5px;
+}
